@@ -12,10 +12,7 @@ export DESKTOP=https://aur.archlinux.org/cgit/aur.git/plain/epsxe.desktop\?h\=ep
 export DEPLOY_OPENGL=1
 
 # Deploy dependencies
-quick-sharun \
-	./epsxe             \
-	/usr/lib/libnsl.so* \
-	/usr/lib/libnss_compat.so*
+quick-sharun ./epsxe
 
 # Additional changes can be done in between here
 
